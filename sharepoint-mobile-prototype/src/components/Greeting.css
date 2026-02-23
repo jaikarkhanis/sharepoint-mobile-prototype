@@ -1,0 +1,11 @@
+.greeting {
+  padding: var(--spacing-lg) var(--spacing-md);
+  padding-top: var(--spacing-xl);
+}
+
+.greeting-text {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  line-height: 1.2;
+}

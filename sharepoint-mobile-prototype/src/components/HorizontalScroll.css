@@ -1,0 +1,52 @@
+.horizontal-scroll-section {
+  margin-top: var(--spacing-xl);
+}
+
+.horizontal-scroll-header {
+  padding: 0 var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.horizontal-scroll-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.horizontal-scroll-container {
+  display: flex;
+  gap: var(--spacing-sm);
+  overflow-x: scroll;
+  overflow-y: hidden;
+  padding: 0 var(--spacing-md);
+  padding-bottom: var(--spacing-xs);
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  /* Ensure container doesn't expand beyond viewport */
+  max-width: 100%;
+  width: 100%;
+  /* Prevent flex wrapping */
+  flex-wrap: nowrap;
+  /* Enable horizontal touch scrolling */
+  touch-action: pan-x;
+  /* Ensure scrolling works */
+  scroll-behavior: smooth;
+  /* Prevent text selection while scrolling */
+  user-select: none;
+  -webkit-user-select: none;
+  /* Show grab cursor to indicate draggable */
+  cursor: grab;
+}
+
+.horizontal-scroll-container.dragging {
+  cursor: grabbing;
+  scroll-behavior: auto;
+}
+
+.horizontal-scroll-container::-webkit-scrollbar {
+  display: none;
+}
+
+.horizontal-scroll-container > * {
+  flex-shrink: 0;
+}

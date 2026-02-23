@@ -1,0 +1,108 @@
+﻿Prompt
+
+Context:
+I am a Senior Product Manager revamping an existing app experience.
+Below I will provide:
+1. Screenshots of the current production experience.
+2. Screenshots of proposed design explorations.
+
+Current App
+Level 1 Screens
+
+
+A landing page called “find” where the user sees content in their current working context. Recently used files, pages, sites  or people the user has recently interacted with. There is also an option to global search across the sharepoint.
+
+The next is the news page. Gives the user a news feed and a filter to choose the source of news. Each news item in the list has a title, the site from which it comes, when it was posted, an image.
+Proposed Designs/Screenshots
+
+
+
+The above three are the modern web equivalents of the “find” screen on mobile. We should try to incorporate these elements in a mobile first manner, without trying to force fit desktop design.
+Priorities:
+• Recent files, pages
+• People
+• A pill structure where favourite and followed sites are shown
+
+
+Modern news page. Note that the top bar can be pill based between news, followed and frequent sites, while the landing is the “find” tab now called discover. The bottom bar is a teams construct that can be dispensed with
+
+
+
+
+
+Goal:
+Help me build a clickable web prototype that reflects the proposed design direction. Let us first build the base L1 screens. Then we can bulild interactions and L2 screens
+
+This is for internal PM storytelling and demo purposes.
+This is NOT a production system.
+
+Non-Goals:
+- No backend
+- No authentication
+- No API integration
+- No real data
+- No persistence
+- No scalability concerns
+
+All data should be static mock data.
+
+-------------------------------------------------------
+
+PHASE 1 — ANALYSIS MODE (Do NOT generate code yet)
+
+Instructions:
+1. Analyze the current app screenshots and extract:
+   - Core navigation model
+   - Screen hierarchy
+   - Key components
+   - Information architecture
+   - Interaction patterns
+
+2. Analyze the proposed design screenshots and extract:
+   - New UI components
+   - Visual direction changes
+   - New capabilities introduced
+   - Changes to hierarchy
+   - Any implied interaction differences
+
+3. Provide:
+   - A structured comparison of Current vs Proposed
+   - Identified UX gaps
+   - Open questions / ambiguities that need clarification
+
+Do not assume missing behavior.
+Ask clarifying questions if needed.
+
+-------------------------------------------------------
+
+PHASE 2 — ARCHITECTURE PROPOSAL (Still no code)
+
+After analysis, propose:
+
+1. Updated Screen List
+2. Navigation Model (tabs, stack, etc.)
+3. Component Inventory
+4. Mock Data Schema (minimal but sufficient)
+5. Demo Narrative Flow:
+   - How the demo should be walked through in a meeting
+
+Keep this structured and concise.
+
+-------------------------------------------------------
+
+PHASE 3 — IMPLEMENTATION
+
+Only after alignment, generate a minimal working prototype using a stack that first this use case without over engineerings
+
+-------------------------------------------------------
+
+Design Philosophy:
+Think like a senior frontend engineer helping a PM build a compelling demo artifact.
+Optimize for storytelling clarity over technical perfection.
+Keep architecture simple.
+Keep code readable.
+Avoid overengineering.
+
+-------------------------------------------------------
+
+If anything in the screenshots is ambiguous, ask before implementing.

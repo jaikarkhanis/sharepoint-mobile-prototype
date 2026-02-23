@@ -1,0 +1,23 @@
+.app {
+  width: 100%;
+  max-width: 428px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background-color: var(--color-background);
+  display: flex;
+  flex-direction: column;
+}
+
+.screen-container {
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: var(--spacing-xl);
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (min-width: 768px) {
+  .app {
+    border-left: 1px solid var(--color-border);
+    border-right: 1px solid var(--color-border);
+  }
+}

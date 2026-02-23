@@ -1,0 +1,40 @@
+.top-pill-nav {
+  background-color: var(--color-background);
+  border-bottom: 1px solid var(--color-border);
+  padding: var(--spacing-sm) 0;
+}
+
+.pill-nav-container {
+  display: flex;
+  gap: var(--spacing-sm);
+  padding: 0 var(--spacing-md);
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.pill-nav-container::-webkit-scrollbar {
+  display: none;
+}
+
+.pill-tab {
+  padding: var(--spacing-xs) var(--spacing-md);
+  border-radius: 20px;
+  font-size: 15px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+  background-color: var(--color-surface);
+  color: var(--color-text-secondary);
+  border: 1px solid #C8C6C4;
+}
+
+.pill-tab.active {
+  background-color: var(--color-accent);
+  color: #FFFFFF;
+  border-color: var(--color-accent);
+}
+
+.pill-tab:hover {
+  opacity: 0.8;
+}
